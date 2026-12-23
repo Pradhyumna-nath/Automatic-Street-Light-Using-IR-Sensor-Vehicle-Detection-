@@ -81,31 +81,9 @@ series with each LED.
 
 14. FLOWCHART
 
-                  START
-                    |
-                    v
-           Initialize Arduino Uno
-                    |
-                    v
-        Set IR sensor pins as INPUT
-                    |
-                    v
-           Set LED pins as OUTPUT
-                    |
-                    v
-        Read IR Sensors 1, 2 and 3
-                    |
-                    v
-        Check each sensor independently
-              /           |           \
-             v            v            v
-        Sensor 1?     Sensor 2?     Sensor 3?
-         /    \        /    \        /    \
 
-    LOW HIGH LOW HIGH LOW HIGH | | | | | | LED 1 LED 1 LED 2 LED 2 LED 3
-    LED 3 ON OFF ON OFF ON OFF   |   |   |
-    ______|_____________|____________| | v Wait 20 ms | v Repeat sensor
-    reading
+<img width="1352" height="2056" alt="image" src="https://github.com/user-attachments/assets/2a2a0559-a208-424a-a1a1-08b249aa0279" />
+
 
 15. ADVANTAGES
 
