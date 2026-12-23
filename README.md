@@ -41,3 +41,12 @@ This system reduces unnecessary electricity consumption and minimizes manual ope
 6. VIRTUAL CIRCUIT / PROJECT CONNECTION DIAGRAM
 
 <img width="787" height="471" alt="image" src="https://github.com/user-attachments/assets/7641402e-e49a-456c-9ca4-cd619bd174a3" />
+
+7.FLOWCHART
+
+<img width="1352" height="2056" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/d5737773-35c5-4bb1-9740-0ca0f3ffb227" />
+
+8.CONCLUSION
+
+The project successfully demonstrates an automatic street lighting system using Arduino Uno and IR sensors. It detects vehicles and switches the corresponding LEDs ON or OFF automatically, reducing unnecessary electricity consumption and manual effort.
+
