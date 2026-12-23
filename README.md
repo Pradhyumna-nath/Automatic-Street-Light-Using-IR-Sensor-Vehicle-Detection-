@@ -1,3 +1,5 @@
+![Uploading image.png…]()
+
 1. Aim of the Experiment
 
 To design and implement an automatic street light system using IR sensors and an Arduino Uno. The system detects the presence of vehicles and automatically turns ON the corresponding street lights. When no vehicle is detected, the lights automatically turn OFF, helping to save electrical energy.
