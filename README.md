@@ -14,21 +14,7 @@ This system reduces unnecessary electricity consumption and minimizes manual ope
 
 3. Components Used
 
-S.No 	         Component	        Quantity
-
-1	            Arduino Uno	           1
-
-2	            IR Sensors             3
-
-3	                LEDs	             3
-
-4	             Breadboard	           1
-
-5	           Jumper Wires	       As required
-
-6             	USB Cable	           1
-
-7	           Computer/Laptop	       1
+<img width="697" height="221" alt="image" src="https://github.com/user-attachments/assets/3503d1ec-28fb-405a-8036-af335af5f69c" />
 
 4. Working of the Project
 
