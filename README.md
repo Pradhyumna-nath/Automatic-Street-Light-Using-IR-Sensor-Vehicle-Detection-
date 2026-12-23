@@ -36,14 +36,8 @@ This system reduces unnecessary electricity consumption and minimizes manual ope
 
 5. Pin Connections
 
-Components           	Arduino Pins
+<img width="692" height="201" alt="image" src="https://github.com/user-attachments/assets/676bdf00-56e2-45c2-9031-f52b519e13a4" />
 
-IR Sensor 1         	Digital Pin 2
+6. VIRTUAL CIRCUIT / PROJECT CONNECTION DIAGRAM
 
-IR Sensor 2	          Digital Pin 3
-
-IR Sensor 3	          Digital Pin 4
-
-LED 1	                Digital Pin 8
-LED 2	Digital Pin 9
-LED 3	Digital Pin 10
+<img width="787" height="471" alt="image" src="https://github.com/user-attachments/assets/7641402e-e49a-456c-9ca4-cd619bd174a3" />
