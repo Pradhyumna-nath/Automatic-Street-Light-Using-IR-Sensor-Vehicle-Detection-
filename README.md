@@ -1,4 +1,5 @@
-![Uploading image.png…]()
+<img width="642" height="390" alt="image" src="https://github.com/user-attachments/assets/5169f529-2b49-4a43-9088-84bf23af892f" />
+
 
 1. Aim of the Experiment
 
